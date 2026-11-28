@@ -8,6 +8,7 @@ Jednoduchý snímač teploty chladiacej kvapaliny postavený na doske **Waveshar
 
 - Meranie 10 kΩ NTC termistora cez ADC vstup **GP29 (ADC3)**.
 - Priemerovanie 20 ADC odčítaní na jedno meranie.
+- Nový údaj sa odosiela približne každých 1,2 sekundy (20 odčítaní s 10 ms odstupom a následná 1 s pauza).
 - Výpočet teploty Beta rovnicou s koeficientom **3950 K**.
 - USB sériový výstup JSON pri rýchlosti **9600 baud**.
 - Integrovaná RGB LED dosky ovládaná pinom **GP16**.
@@ -83,7 +84,7 @@ Kľúč **temp2** je názov kanála očakávaný upraveným pluginom Fan Control
 {"temp2":100.0}
 ~~~
 
-Táto núdzová hodnota nie je skutočná teplota; chyba je signalizovaná červenou LED.
+Táto núdzová hodnota nie je skutočná teplota; chyba je signalizovaná červenou LED. Vo Fan Control treba overiť, že použitá krivka ventilátorov alebo iná ochranná konfigurácia reaguje na hodnotu 100 °C bezpečným spôsobom.
 
 ## Nahratie firmvéru
 
