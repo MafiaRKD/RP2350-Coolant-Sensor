@@ -136,4 +136,4 @@ AIDA64 používa hodnotu **DW1** ako celočíselnú teplotu v °C. Fan Control s
 
 ## Licencia
 
-Samostatná licencia pre tento hardvérový/firmvérový projekt zatiaľ nebola pridaná. Pred ďalším verejným šírením je potrebné zvoliť licenciu a doplniť súbor **LICENSE**.
+Projekt je zverejnený pod licenciou **MIT**. Úplné znenie podmienok je v súbore [LICENSE](LICENSE).
